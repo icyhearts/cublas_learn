@@ -1,0 +1,1 @@
+cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_CUDA_COMPILER=/usr/local/cuda-12.6/bin/nvcc ..
